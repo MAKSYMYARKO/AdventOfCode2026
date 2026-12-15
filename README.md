@@ -2,15 +2,13 @@
 
 My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in Python.
 
-This repository documents my progress in problem-solving, algorithms, and data structures.
+![Stars](https://img.shields.io/badge/Stars-24%2F24-gold)
+![Progress](https://img.shields.io/badge/Progress-100%25-brightgreen)
+![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 
 ## 📊 Progress
 
-![Stars](https://img.shields.io/badge/Stars-24%2F24-gold)
-![Completed](https://img.shields.io/badge/Days-12%2F12-brightgreen)
-![Python](https://img.shields.io/badge/Python-3-blue)
-
-**24/24 stars — all 12 days completed!**
+**12/12 days completed — 24/24 stars earned.**
 
 | Day | Puzzle | Solution | Stars |
 |:---:|---|---|:---:|
@@ -29,7 +27,7 @@ This repository documents my progress in problem-solving, algorithms, and data s
 
 ## 📁 Repository Structure
 
-Each day has its own directory containing a Python solution and puzzle input file(s).
+Each day has its own directory containing a Python solution.
 
 ```text
 adventcalendar/
@@ -57,14 +55,22 @@ adventcalendar/
 │   └── day11.py
 ├── day12_Unfathomable Workshop/
 │   └── day12.py
+├── main.py
 └── README.md
 ```
 
 ## 🧠 Algorithms and Concepts
 
+Throughout this challenge, I explored and practiced:
+
 - Breadth-first search (BFS)
 - Depth-first search (DFS)
-- Backtracking and constraint propagation
-- Graph algorithms and shortest paths
+- Dijkstra's algorithm
+- A* search algorithm
+- Backtracking
+- Constraint propagation
 - Dynamic programming
+- Union-Find (Disjoint Set Union)
+- Graph traversal
 - Interval processing
+- Recursion
